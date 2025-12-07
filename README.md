@@ -2,6 +2,8 @@
 
 Мобильная версия игры "Захвати Меня" на Flutter + Flame для Android.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 ## Требования
 
 - Flutter SDK 3.6.0 или выше
@@ -118,3 +120,26 @@ lib/
 - Полноценные экраны победы/поражения
 - Сохранение прогресса
 - Система достижений
+
+## Лицензия
+
+Этот проект распространяется под лицензией MIT. Подробности см. в файле [LICENSE](LICENSE).
+
+## Вклад в проект
+
+Приветствуются любые вклады! Если вы хотите внести свой вклад:
+
+1. Форкните репозиторий
+2. Создайте ветку для вашей функции (`git checkout -b feature/AmazingFeature`)
+3. Закоммитьте изменения (`git commit -m 'Add some AmazingFeature'`)
+4. Запушьте в ветку (`git push origin feature/AmazingFeature`)
+5. Откройте Pull Request
+
+## Автор
+
+britov
+
+## Благодарности
+
+- [Flame](https://flame-engine.org/) - игровой движок для Flutter
+- [Yandex Mobile Ads](https://yandex.ru/dev/mobile-ads/) - SDK для показа рекламы
