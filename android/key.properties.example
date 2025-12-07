@@ -1,0 +1,10 @@
+# Пример конфигурационного файла для подписи Android приложения
+# Скопируйте этот файл в key.properties и заполните реальными значениями
+# 
+# ВАЖНО: key.properties уже добавлен в .gitignore и не будет закоммичен в репозиторий
+
+storePassword=your_store_password_here
+keyPassword=your_key_password_here
+keyAlias=your_key_alias_here
+storeFile=../keystore.jks
+

@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Flutter: Debug",
+            "type": "dart",
+            "request": "launch",
+            "program": "zahvati_mena_mobile/lib/main.dart",
+            "cwd": "${workspaceFolder}/zahvati_mena_mobile",
+            "flutterMode": "debug"
+        },
+        {
+            "name": "Flutter: Profile",
+            "type": "dart",
+            "request": "launch",
+            "program": "zahvati_mena_mobile/lib/main.dart",
+            "cwd": "${workspaceFolder}/zahvati_mena_mobile",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "Flutter: Release",
+            "type": "dart",
+            "request": "launch",
+            "program": "zahvati_mena_mobile/lib/main.dart",
+            "cwd": "${workspaceFolder}/zahvati_mena_mobile",
+            "flutterMode": "release"
+        }
+    ]
+}
+
+
