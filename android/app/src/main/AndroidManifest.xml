@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="zahvati_mena_mobile"
+        android:label="Захвати меня"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
